@@ -53,7 +53,7 @@ h1 {
   letter-spacing: -0.03em;
   text-wrap: balance;
 }
-.lede { margin: 0; max-width: 32em; font-size: 18px; line-height: 1.55; color: var(--body); text-wrap: pretty; }
+.lede { margin: 0; max-width: 36em; font-size: 16px; line-height: 1.6; color: var(--body); text-wrap: pretty; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
   display: inline-flex; align-items: center; gap: 10px;
@@ -72,7 +72,9 @@ h1 {
   .site-header { display: none; }                 /* the logo carries the name on phones */
   .hero { padding-top: 40px; padding-bottom: 40px; gap: 32px; }
   .hero-logo { order: -1; justify-content: flex-start; }
-  .hero-logo img { width: 200px; }
+  .hero-logo img { width: 140px; }
+  .hero-copy { gap: 20px; }
+  .lede { font-size: 15px; }
 }
 
 /* logo: a soft radial reveal grows from the soma once on load */
